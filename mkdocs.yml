@@ -1,0 +1,44 @@
+site_name: جزوات درسی من
+site_description: جزوات رایگان برای مقاطع مختلف
+site_url: https://mmnnggw10-ctrl.github.io/jozve-site/
+repo_url: https://github.com/mmnnggw10-ctrl/jozve-site
+repo_name: jozve-site
+
+theme:
+  name: material
+  language: fa
+  direction: rtl
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: حالت تاریک
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: حالت روشن
+
+nav:
+  - خانه: index.md
+  - متوسطه اول:
+      - motavassete-avval/index.md
+      - پایه هفتم:
+          - motavassete-avval/paye-haftom/index.md
+          - ریاضی: motavassete-avval/paye-haftom/riazi.md
+          - علوم: motavassete-avval/paye-haftom/oloum.md
+      - پایه هشتم: motavassete-avval/paye-hashtom/index.md
+      - پایه نهم: motavassete-avval/paye-nohom/index.md
+  - متوسطه دوم: motavassete-dovom/index.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
